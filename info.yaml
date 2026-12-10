@@ -1,14 +1,14 @@
 # Tiny Tapeout project information
 project:
   title: "4-bit Registered Adder"
-  author: "Juan Sebastian Moya-Baquero"
+  author: "Sabbir"
   discord: ""
   description: "4-bit synchronous binary adder with carry-in and carry-out"
   language: "Verilog"
   clock_hz: 40000000
   tiles: "1x1"
 
-  top_module: "tt_um_juansebastian_moya_adder_4b"
+  top_module: "tt_um_sabbir_adder_4b"
 
   source_files:
     - "project.v"
