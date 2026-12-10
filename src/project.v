@@ -1,6 +1,6 @@
 `default_nettype none
 
-module tt_um_juansebastian_moya_adder_4b (
+module tt_um_sabbir_adder_4b (
     input  wire [7:0] ui_in,
     output wire [7:0] uo_out,
     input  wire [7:0] uio_in,
